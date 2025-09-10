@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Map Demo</title>
+</head>
+<body>
+
+  <h2>Click on up and down hills </h2>
+
+  <!-- Image with usemap -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/800px-Fronalpstock_big.jpg" usemap="#demoMap" alt="Scenic View">
+
+  <!-- Define the map -->
+  <map name="demoMap">
+    <!-- Rectangle area -->
+    <area shape="rect" coords="100,100,300,200" href="https://en.wikipedia.org/wiki/Mountain" alt="Mountain">
+
+    <!-- Circle area -->
+    <area shape="circle" coords="500,300,50" href="https://en.wikipedia.org/wiki/Sky" alt="Sky">
+  </map>
+
+</body>
+</html>

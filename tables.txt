@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Table</title>
+</head>
+<body>
+  <h2>HTML Table</h2>
+  <table border="1" cellpadding="10">
+    <tr>
+      <td>Cell 1</td>
+      <td>Cell 2</td>
+      <td>Cell 3</td>
+    </tr>
+    <tr>
+      <td rowspan="2">Cell 4</td>
+      <td>Cell 5</td>
+      <td>Cell 6</td>
+      <td>Cell 7</td>
+    </tr>
+    <tr>
+      <td colspan="3">Cell 8</td>
+    </tr>
+    <tr>
+      <td>Cell 9</td>
+      <td>Cell 10</td>
+    </tr>
+  </table>
+</body>
+</html>
+
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>School Timetable</title>
+</head>
+<body>
+  <h2>Weekly School Timetable</h2>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th>Day</th>
+      <th>I<br>9:30–10:20</th>
+      <th>II<br>10:20–11:10</th>
+      <th>III<br>11:10–12:00</th>
+      <th>Break<br>12:00–12:40</th>
+      <th>IV<br>12:40–1:30</th>
+      <th>V<br>1:30–2:20</th>
+      <th>VI<br>2:20–3:10</th>
+      <th>VII<br>3:10–4:00</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>Eng</td>
+      <td>Mat</td>
+      <td>Che</td>
+      <td rowspan="5">Break</td>
+      <td>Phy</td>
+      <td>LAB</td>
+      <td>LIBRARY</td>
+      <td>SPORTS</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>Mat</td>
+      <td>Eng</td>
+      <td>Phy</td>
+      <td>Che</td>
+      <td>LAB</td>
+      <td>SPORTS</td>
+      <td>LIBRARY</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>Che</td>
+      <td>Mat</td>
+      <td>Eng</td>
+      <td>LAB</td>
+      <td>Phy</td>
+      <td>LIBRARY</td>
+      <td>SPORTS</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>Eng</td>
+      <td>Che</td>
+      <td>Mat</td>
+      <td>LIBRARY</td>
+      <td>SPORTS</td>
+      <td>LAB</td>
+      <td>Phy</td>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>SPORTS</td>
+      <td>LIBRARY</td>
+      <td>LAB</td>
+      <td>Mat</td>
+      <td>Eng</td>
+      <td>Che</td>
+      <td>PLAY</td>
+    </tr>
+  </table>
+</body>
+</html>
+
+
